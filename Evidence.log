@@ -1,0 +1,13 @@
+# Selected CentOS log lines. Source addresses and deleted account pseudonymized.
+Feb  6 22:58:49 centos8 sshd[3345]: Failed password for invalid user centos8 from 192.0.2.9 port 53552 ssh2
+Feb  6 23:01:04 centos8 sudo[3383]:  centos : TTY=pts/0 ; PWD=/home/centos ; USER=root ; COMMAND=/bin/passwd centos
+Feb  6 23:01:16 centos8 passwd[3385]: pam_unix(passwd:chauthtok): password changed for centos
+Feb  6 23:02:22 centos8 sshd[3426]: Failed password for invalid user centos8 from 192.0.2.9 port 59297 ssh2
+Feb  6 23:02:53 centos8 sshd[3436]: Accepted password for centos from 192.0.2.9 port 59305 ssh2
+Feb  6 23:02:53 centos8 sshd[3440]: Accepted password for centos from 192.0.2.9 port 59307 ssh2
+Feb  6 23:03:15 centos8 sudo[3596]:  centos : TTY=pts/1 ; PWD=/home/centos ; USER=root ; COMMAND=/bin/su
+Feb  6 23:03:15 centos8 sudo[3596]: pam_unix(sudo:session): session opened for user root by centos(uid=0)
+Feb  6 23:10:36 centos8 userdel[6175]: delete user 'lab-user'
+Feb  6 23:13:07 centos8 sudo[3596]: pam_unix(sudo:session): session closed for user root
+Feb  6 23:13:07 centos8 sshd[3436]: pam_unix(sshd:session): session closed for user centos
+Feb  6 23:13:07 centos8 sshd[3440]: pam_unix(sshd:session): session closed for user centos
