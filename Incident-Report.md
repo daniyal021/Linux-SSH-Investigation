@@ -2,7 +2,6 @@
 
 > Public copy. Source addresses use documentation ranges and the deleted account uses an alias. The original sources were private addresses.
 
-**Analyst** Malik Daniyal Ahmed  
 **Environment** Personal CentOS lab, host `centos8`  
 **Disposition** Closed as authorized lab activity
 
